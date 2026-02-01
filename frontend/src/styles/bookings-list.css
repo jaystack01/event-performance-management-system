@@ -1,0 +1,183 @@
+/* ===== List Container ===== */
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== Empty State ===== */
+.booking-empty {
+  padding: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: #8b949e;
+}
+
+/* ===== Card ===== */
+.booking-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 16px 20px;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.booking-card:hover {
+  background-color: #1a1f28;
+}
+
+/* ===== Filters ===== */
+.booking-filters {
+  display: flex;
+  flex-wrap: wrap;       
+  gap: 8px;             
+  margin-bottom: 16px;
+}
+
+.filter-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background-color: #161b22;
+  color: #c9d1d9;
+  cursor: pointer;
+  transition: 0.15s ease;
+  flex: 1 1 auto;      
+  min-width: 80px;
+  text-align: center;
+}
+
+.filter-btn.active {
+  background-color: #30363d;
+  color: #f0f6fc;
+}
+
+@media (max-width: 480px) {
+  .filter-btn {
+    font-size: 12px;
+    padding: 4px 8px;
+    min-width: 60px;
+  }
+}
+
+/* ===== Left Section ===== */
+.booking-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.booking-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #f0f6fc;
+}
+
+.booking-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+  color: #c9d1d9;
+}
+
+.booking-performer,
+.booking-time {
+  color: #8b949e;
+}
+
+/* ===== Right Section ===== */
+.booking-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  min-width: 100px;
+}
+
+/* ===== Status Badges ===== */
+.booking-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+.status-pending {
+  background-color: rgba(210, 153, 34, 0.15);
+  color: #d29922;
+}
+
+.status-accepted {
+  background-color: rgba(63, 185, 80, 0.15);
+  color: #3fb950;
+}
+
+.status-rejected {
+  background-color: rgba(248, 81, 73, 0.15);
+  color: #f85149;
+}
+
+/* ===== Action Buttons ===== */
+.booking-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.booking-action {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.booking-action.accept {
+  background-color: rgba(63, 185, 80, 0.15);
+  color: #3fb950;
+  border-color: rgba(63, 185, 80, 0.4);
+}
+
+.booking-action.accept:hover {
+  background-color: rgba(63, 185, 80, 0.25);
+}
+
+.booking-action.reject {
+  background-color: rgba(248, 81, 73, 0.15);
+  color: #f85149;
+  border-color: rgba(248, 81, 73, 0.4);
+}
+
+.booking-action.reject:hover {
+  background-color: rgba(248, 81, 73, 0.25);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 640px) {
+  .booking-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .booking-right {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 12px;
+  }
+
+  .booking-actions {
+    justify-content: flex-end;
+  }
+}

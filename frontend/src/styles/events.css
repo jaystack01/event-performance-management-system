@@ -1,0 +1,278 @@
+/* ===== Page ===== */
+.event-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.event-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.event-search {
+  flex: 1;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.event-create-btn {
+  background: #238636;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.event-create-btn:hover {
+  background: #2ea043;
+}
+
+/* ===== List ===== */
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Empty State ===== */
+.event-empty {
+  padding: 32px;
+  text-align: center;
+  color: #8b949e;
+  font-size: 14px;
+}
+
+/* ===== Card ===== */
+.event-card {
+  padding: 20px;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Header ===== */
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #f0f6fc;
+}
+
+.event-date {
+  font-size: 12px;
+  color: #8b949e;
+}
+
+/* ===== Description ===== */
+.event-description {
+  font-size: 14px;
+  color: #c9d1d9;
+  line-height: 1.5;
+}
+
+.event-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ===== Meta ===== */
+.event-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.event-time {
+  color: #8b949e;
+}
+
+.event-limits {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.event-limits strong {
+  color: #c9d1d9;
+  font-weight: 500;
+}
+
+.event-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* ===== Book Button ===== */
+.book-button {
+  background: #238636;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.book-button:hover {
+  background: #2ea043;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 640px) {
+  .event-limits {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+
+/* ===== Modal ===== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: "Inter", sans-serif;
+}
+
+/* Reset heading/p label margins inside modal */
+.modal h2,
+.modal p,
+.modal label {
+  margin: 0;
+}
+
+/* Form */
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-form input,
+.modal-form textarea {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.modal-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+/* Form groups and time rows */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.time-row {
+  display: flex;
+  gap: 12px;
+}
+
+.time-row .form-group {
+  flex: 1;
+}
+
+/* Error message */
+.form-error {
+  color: #f85149;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Actions */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.modal-actions .btn,
+.modal-actions button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.modal-actions .btn-primary,
+.modal-actions button[type="submit"] {
+  background: #238636;
+  color: #fff;
+}
+.modal-actions .btn-primary:hover,
+.modal-actions button[type="submit"]:hover {
+  background: #2ea043;
+}
+
+.modal-actions .btn-secondary,
+.modal-actions button[type="button"] {
+  background: #30363d;
+  color: #c9d1d9;
+}
+.modal-actions .btn-secondary:hover,
+.modal-actions button[type="button"]:hover {
+  background: #484f58;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .time-row {
+    flex-direction: column;
+  }
+}

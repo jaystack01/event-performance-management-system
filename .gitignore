@@ -1,0 +1,30 @@
+# Node modules (both backend & frontend)
+backend/node_modules/
+frontend/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables (never push .env)
+backend/.env
+frontend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend build/dist output
+frontend/dist/
+
+# Optional: IDE/editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Optional: test coverage reports
+coverage/
